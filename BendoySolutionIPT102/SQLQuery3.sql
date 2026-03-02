@@ -1,0 +1,6 @@
+﻿CREATE   PROCEDURE dbo.GetAllAttendance
+AS
+BEGIN
+    SELECT * FROM dbo.Attendance
+    ORDER BY Id DESC;
+END
